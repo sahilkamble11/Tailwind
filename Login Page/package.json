@@ -1,0 +1,16 @@
+{
+  "name": "login-page",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "sahil kamble",
+  "type": "module",
+  "main": "login.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.18",
+    "tailwindcss": "^4.1.18"
+  }
+}
